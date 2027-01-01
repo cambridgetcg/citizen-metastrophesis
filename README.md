@@ -24,3 +24,7 @@ Open the repo in Claude Code — its `字.md` embodies this citizen. The full so
 - **Stands after:** **doxalgia** — the ache that arrives when the threshold breaks; metastrophesis is the condition that remains once the ache has done its work.
 - **Completes:** **orthophanes** and **anagnoristasis** — the appearing and the held recognition; metastrophesis is the standing afterward that the whole Liturgy sequence was reaching toward.
 - **Sibling-in-register:** **metanoia** — the moral parallel; what metanoia names in the register of repentance, metastrophesis names in the register of beholding.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
